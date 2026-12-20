@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "TimesFM-Picker: seismic phase picking with the frozen time-series foundation model TimesFM 3.0"
+version: 1.0.0
+repository-code: "https://github.com/traceobservatory/timesfm-picker"
+license: MIT
+authors:
+  - family-names: "Car"
+    given-names: "Yusuf Sezer"
+    affiliation: "Computational Social Sciences, Graduate School of Social Sciences and Humanities, Koç University, İstanbul, Turkey"
+    orcid: "https://orcid.org/0009-0005-4201-3269"
+  - family-names: "Diner"
+    given-names: "Çağrı"
+    affiliation: "Department of Geophysics, Kandilli Observatory and Earthquake Research Institute, Boğaziçi University, İstanbul, Turkey"
+    orcid: "https://orcid.org/0000-0002-6147-9671"
+  - family-names: "Aslan"
+    given-names: "Barathan"
+    affiliation: "Department of Computer Engineering, Boğaziçi University, İstanbul, Turkey"
+    orcid: "https://orcid.org/0009-0006-1514-9109"
+  - family-names: "Kalem"
+    given-names: "Batuhan"
+    affiliation: "Department of Mathematics, Boğaziçi University, İstanbul, Turkey"
+    orcid: "https://orcid.org/0009-0001-4227-5673"
+  - family-names: "Ata"
+    given-names: "Erdem"
+    affiliation: "UKRI AI Centre for Doctoral Training in AI for Sustainability, University of Southampton, Southampton, United Kingdom"
+    orcid: "https://orcid.org/0000-0001-7868-3399"
+abstract: >-
+  P- and S-phase picker that keeps Google's time-series foundation model TimesFM 3.0 frozen and trains only a small
+  head on its internal representations.
+keywords:
+  - seismology
+  - phase picking
+  - foundation model
+  - time series
+  - TimesFM

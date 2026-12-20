@@ -1,0 +1,7 @@
+subset,test_records,test_event_records,test_noise_records,P_arrivals,S_arrivals
+"STEAD->INSTANCE, all records (check)",383994,344242,39752,344242,211663
+"STEAD->INSTANCE, stations not in STEAD",251954,212202,39752,212202,134957
+"STEAD->INSTANCE, stations also in STEAD",171792,132040,39752,132040,76706
+"STEAD->STEAD, events not in the training split",49037,25511,23526,25510,25511
+"STEAD->STEAD, events not in our 50k training subset",113792,90266,23526,90263,90266
+"INSTANCE->STEAD, stations not in INSTANCE",126007,102538,23469,102536,102538

@@ -1,0 +1,59 @@
+{
+ "gpu": "NVIDIA L4",
+ "params": {
+  "TimesFM 3.0 (frozen)": 330710976,
+  "head (trained)": 245376,
+  "PhaseNet": 268443,
+  "EQTransformer": 376935
+ },
+ "timing": [
+  {
+   "model": "TimesFM-Picker",
+   "window_s": 59.84,
+   "batch": 16,
+   "s_per_batch": 3.964072561264038,
+   "x_real_time": 241.52938302791756,
+   "latency_1_window_s": 1.4998957157135009
+  },
+  {
+   "model": "TimesFM-Picker (1x)",
+   "window_s": 59.84,
+   "batch": 16,
+   "s_per_batch": 1.9972447395324706,
+   "x_real_time": 479.3804089448369,
+   "latency_1_window_s": 0.7421866416931152
+  },
+  {
+   "model": "TimesFM-Picker",
+   "window_s": 120.0,
+   "batch": 8,
+   "s_per_batch": 5.258127641677857,
+   "x_real_time": 182.57449522348722,
+   "latency_1_window_s": 2.884553384780884
+  },
+  {
+   "model": "TimesFM-Picker (1x)",
+   "window_s": 120.0,
+   "batch": 8,
+   "s_per_batch": 2.6722171306610107,
+   "x_real_time": 359.25224375854907,
+   "latency_1_window_s": 1.4488173007965088
+  },
+  {
+   "model": "PhaseNet",
+   "window_s": 30.01,
+   "batch": 256,
+   "s_per_batch": 0.005726814270019531,
+   "x_real_time": 1341506.7501348876,
+   "latency_1_window_s": 0.002534770965576172
+  },
+  {
+   "model": "EQTransformer",
+   "window_s": 60.0,
+   "batch": 256,
+   "s_per_batch": 0.040919160842895506,
+   "x_real_time": 375374.2668128749,
+   "latency_1_window_s": 0.011028814315795898
+  }
+ ]
+}

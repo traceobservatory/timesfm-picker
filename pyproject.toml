@@ -1,0 +1,63 @@
+[project]
+name = "timesfm-picker"
+version = "1.0.0"
+description = "TimesFM-Picker: seismic P- and S-phase picking with the frozen time-series foundation model TimesFM 3.0"
+readme = "README.md"
+authors = [
+  { name = "Yusuf Sezer Car" },
+  { name = "Çağrı Diner" },
+  { name = "Barathan Aslan" },
+  { name = "Batuhan Kalem" },
+  { name = "Erdem Ata" },
+]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+keywords = ["seismology", "phase picking", "foundation model", "time series", "TimesFM"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering :: Physics",
+  "Intended Audience :: Science/Research",
+]
+# lower bounds: the versions of the article's runs (REPRODUCE.md); timesfm is pinned
+dependencies = [
+  "timesfm[torch]==3.0.2",
+  "torch>=2.9",
+  "numpy>=2.2",
+  "scipy>=1.15",
+  "pandas>=2.3",
+  "pyarrow>=25.0",
+]
+
+[project.urls]
+Repository = "https://github.com/traceobservatory/timesfm-picker"
+
+[project.optional-dependencies]
+# reproducing the article (data, baselines, pipeline, analysis): SeisBench datasets and baselines, scoring; reading miniSEED
+reproduce = ["seisbench>=0.12", "obspy>=1.5", "scikit-learn>=1.7", "tabulate>=0.10"]
+
+[project.scripts]
+timesfm-picker = "timesfm_picker.cli:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["timesfm_picker*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "N"]
+# B023: the closures over loop variables are called inside the loop; B905: zip() without strict= is intended
+ignore = ["B023", "B905"]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["timesfm_picker.config.PickerConfig"]

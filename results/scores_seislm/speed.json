@@ -1,0 +1,55 @@
+{
+ "gpu": "NVIDIA L4",
+ "torch": "2.9.1+cu129",
+ "params": {
+  "SeisLM-base FT (all trained)": 11341438,
+  "PhaseNet": 268443
+ },
+ "timing": [
+  {
+   "model": "SeisLM-base FT",
+   "precision": "fp32",
+   "window_s": 30.01,
+   "batch": 256,
+   "s_per_batch": 1.1984846115112304,
+   "x_real_time": 6410.228321841086,
+   "latency_1_window_s": 0.004828834533691406
+  },
+  {
+   "model": "SeisLM-base FT",
+   "precision": "fp32",
+   "window_s": 30.01,
+   "batch": 64,
+   "s_per_batch": 0.2874900817871094,
+   "x_real_time": 6680.7174287920725,
+   "latency_1_window_s": 0.005135726928710937
+  },
+  {
+   "model": "SeisLM-base FT",
+   "precision": "tf32",
+   "window_s": 30.01,
+   "batch": 256,
+   "s_per_batch": 0.9160991668701172,
+   "x_real_time": 8386.166342938308,
+   "latency_1_window_s": 0.004766654968261719
+  },
+  {
+   "model": "SeisLM-base FT",
+   "precision": "tf32",
+   "window_s": 30.01,
+   "batch": 64,
+   "s_per_batch": 0.2255307674407959,
+   "x_real_time": 8516.088610855224,
+   "latency_1_window_s": 0.00471339225769043
+  },
+  {
+   "model": "PhaseNet",
+   "precision": "fp32",
+   "window_s": 30.01,
+   "batch": 256,
+   "s_per_batch": 0.005344104766845703,
+   "x_real_time": 1437576.607341578,
+   "latency_1_window_s": 0.002487325668334961
+  }
+ ]
+}

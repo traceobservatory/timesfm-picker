@@ -1,0 +1,54 @@
+{
+ "model": "TimesFM-Picker (pca_dim 64, width 80)",
+ "timesfm": "TimesFM 3.0, frozen (Hugging Face google/timesfm-3.0-pytorch, revision 43046b85ec22d584a13f8098c2ed39c889e129c2)",
+ "config": {
+  "feature_sets": [
+   "f1",
+   "f5",
+   "f10",
+   "f15",
+   "f20",
+   "r1",
+   "r5",
+   "r10",
+   "r15",
+   "r20"
+  ],
+  "pca_dim": 64,
+  "input": "timesfm",
+  "timesfm_weights": "pretrained",
+  "width": 80,
+  "dilations": [
+   1,
+   2,
+   4,
+   8
+  ],
+  "dropout": 0.15,
+  "n_amplitude": 4,
+  "label_sigma": 10.0,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.03,
+  "warmup_epochs": 0.5,
+  "batch_size": 32,
+  "max_epochs": 14,
+  "patience": 4,
+  "max_val": 3000,
+  "seed": 0,
+  "shift_eval": 16,
+  "peak_floor": 0.05,
+  "peak_distance": 50
+ },
+ "heads": [
+  "stead",
+  "instance"
+ ],
+ "source": "model/ folder of the article's run of the timesfm_picker pipeline",
+ "pca": "per training dataset: first 300 records of training shard 3 of that dataset, no labels",
+ "sha256": {
+  "head_instance.pt": "75b6473d6a2751a742b6b1e80c1b312a95a8fb14796c723425d754e8afbed26a",
+  "head_stead.pt": "d96e84a2abae7657d0c8401d1abbb52aaaf5a757d21b20b7eea00a57ca28fd77",
+  "pca_instance.npz": "ae3bf53828df67d8bf1b1e46dc0c27a68749bd1f6f3a2c7b58cefcc0259cdd90",
+  "pca_stead.npz": "15ff7187d3d33a9f49731a41c38f8f9cf01e9e4cb3bbc55612f849294c78e5ea"
+ }
+}
