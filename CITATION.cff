@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "TimesFM-Picker: seismic phase picking with the frozen time-series foundation model TimesFM 3.0"
+title: "TimesFM-Picker: Seismic Phase Picking With the Frozen Time-Series Foundation Model TimesFM 3.0"
 version: 1.0.0
 repository-code: "https://github.com/traceobservatory/timesfm-picker"
 license: MIT
